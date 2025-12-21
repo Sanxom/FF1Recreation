@@ -75,7 +75,7 @@ namespace FF1.Character
         public SpellKnowledge BlackMagicKnowledge => _blackMagicKnowledge;
 
         public bool IsAlive => _currentHP > 0;
-        public bool IsDefeated => _currentHP <= 0;
+        public bool IsKO => _currentHP <= 0;
 
         #endregion
 
@@ -420,6 +420,15 @@ namespace FF1.Character
             Debug.Log($"{_name} fully restored!");
         }
 
+        public void CureAllStatusEffects()
+        {
+            // If you have a status effects collection, clear it:
+            // statusEffects.Clear();
+
+            // For now, this is a placeholder
+            Debug.Log($"{Name}'s status effects cured");
+        }
+
         /// <summary>
         /// Revive from defeat
         /// </summary>
@@ -439,12 +448,13 @@ namespace FF1.Character
         /// <summary>
         /// Create a BattleEntity from this character for combat
         /// </summary>
-        public Combat.BattleEntity CreateBattleEntity()
+        public BattleEntity CreateBattleEntity()
         {
-            GameObject entityObject = new GameObject($"BattleEntity_{_name}");
-            Combat.BattleEntity entity = entityObject.AddComponent<Combat.BattleEntity>();
+            // Create GameObject for the battle entity
+            GameObject entityObj = new($"BattleEntity_{Name}");
+            BattleEntity entity = entityObj.AddComponent<BattleEntity>();
 
-            // Initialize the battle entity with this character's data
+            // Initialize from this character's data
             entity.InitializeFromCharacterData(this);
 
             return entity;

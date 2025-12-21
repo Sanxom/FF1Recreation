@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 using FF1.Combat;
+using FF1.Character;
 
 namespace FF1.Data
 {
@@ -16,7 +17,7 @@ namespace FF1.Data
         private static GameDatabase _instance;
 
         [Header("Character Classes")]
-        [SerializeField] private Character.CharacterClass[] _characterClasses;
+        [SerializeField] private CharacterClass[] _characterClasses;
 
         [Header("Spells")]
         [SerializeField] private Spell[] _whiteMagicSpells;
@@ -34,7 +35,7 @@ namespace FF1.Data
         [SerializeField] private EnemyDefinition[] _enemies;
 
         // Cached dictionaries for fast lookup
-        private Dictionary<string, Character.CharacterClass> _classLookup;
+        private Dictionary<string, CharacterClass> _classLookup;
         private Dictionary<string, Spell> _spellLookup;
         private Dictionary<string, Item> _itemLookup;
         private Dictionary<string, EnemyDefinition> _enemyLookup;
@@ -72,7 +73,7 @@ namespace FF1.Data
         private void BuildLookupTables()
         {
             // Character Classes
-            _classLookup = new Dictionary<string, Character.CharacterClass>();
+            _classLookup = new Dictionary<string, CharacterClass>();
             foreach (var characterClass in _characterClasses)
             {
                 if (characterClass != null && !string.IsNullOrEmpty(characterClass.ClassId))
@@ -177,7 +178,7 @@ namespace FF1.Data
         /// <summary>
         /// Get character class by ID
         /// </summary>
-        public Character.CharacterClass GetCharacterClass(string classId)
+        public CharacterClass GetCharacterClass(string classId)
         {
             if (_classLookup.TryGetValue(classId, out var characterClass))
             {
@@ -191,7 +192,7 @@ namespace FF1.Data
         /// <summary>
         /// Get all base character classes (non-promoted)
         /// </summary>
-        public Character.CharacterClass[] GetBaseCharacterClasses()
+        public CharacterClass[] GetBaseCharacterClasses()
         {
             return _characterClasses.Where(c => !c.ClassName.Contains("Knight") &&
                                                 !c.ClassName.Contains("Ninja") &&
@@ -202,7 +203,7 @@ namespace FF1.Data
         /// <summary>
         /// Get all character classes
         /// </summary>
-        public Character.CharacterClass[] GetAllCharacterClasses()
+        public CharacterClass[] GetAllCharacterClasses()
         {
             return _characterClasses;
         }
@@ -436,89 +437,4 @@ namespace FF1.Data
 
         #endregion
     }
-
-    #region Enemy Definition
-
-    /// <summary>
-    /// Enemy Definition ScriptableObject
-    /// </summary>
-    [CreateAssetMenu(fileName = "New Enemy", menuName = "FF1/Combat/Enemy")]
-    public class EnemyDefinition : ScriptableObject
-    {
-        [Header("Identity")]
-        [SerializeField] private string _enemyName;
-        [SerializeField] private string _enemyId;
-        [SerializeField] private string _description;
-        [SerializeField] private Sprite _battleSprite;
-
-        [Header("Stats")]
-        [SerializeField] private int _level = 1;
-        [SerializeField] private int _maxHP = 50;
-        [SerializeField] private int _maxMP = 0;
-        [SerializeField] private int _attack = 10;
-        [SerializeField] private int _defense = 5;
-        [SerializeField] private int _magicAttack = 5;
-        [SerializeField] private int _magicDefense = 5;
-        [SerializeField] private int _agility = 10;
-        [SerializeField] private int _luck = 10;
-
-        [Header("Rewards")]
-        [SerializeField] private int _experienceReward = 50;
-        [SerializeField] private int _goldReward = 20;
-        [SerializeField] private Item[] _possibleDrops;
-        [SerializeField] private float _dropChance = 0.1f;
-
-        [Header("Resistances")]
-        [SerializeField] private Combat.ResistanceProfile _resistances;
-
-        [Header("AI Behavior")]
-        [SerializeField] private AIBehaviorType _behaviorType;
-
-        public string EnemyName => _enemyName;
-        public string EnemyId => _enemyId;
-        public string Description => _description;
-        public Sprite BattleSprite => _battleSprite;
-
-        public int Level => _level;
-        public int MaxHP => _maxHP;
-        public int MaxMP => _maxMP;
-        public int Attack => _attack;
-        public int Defense => _defense;
-        public int MagicAttack => _magicAttack;
-        public int MagicDefense => _magicDefense;
-        public int Agility => _agility;
-        public int Luck => _luck;
-
-        public int ExperienceReward => _experienceReward;
-        public int GoldReward => _goldReward;
-        public Item[] PossibleDrops => _possibleDrops;
-        public float DropChance => _dropChance;
-
-        public Combat.ResistanceProfile Resistances => _resistances;
-        public AIBehaviorType BehaviorType => _behaviorType;
-
-        private void OnValidate()
-        {
-            if (string.IsNullOrEmpty(_enemyId))
-            {
-                _enemyId = _enemyName.ToLower().Replace(" ", "_");
-            }
-        }
-    }
-
-    /// <summary>
-    /// AI Behavior Types
-    /// </summary>
-    public enum AIBehaviorType
-    {
-        Aggressive,     // Always attacks
-        Defensive,      // Defends when low HP
-        Balanced,       // Mix of attack and defense
-        Caster,         // Prefers magic
-        Support,        // Buffs allies
-        Berserker,      // High damage, low defense
-        Cowardly        // Attempts to flee when low HP
-    }
-
-    #endregion
 }

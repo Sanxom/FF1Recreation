@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using UnityEngine.InputSystem.LowLevel;
 
 namespace FF1.Core
 {
@@ -15,7 +16,8 @@ namespace FF1.Core
         Dungeon,
         Battle,
         GameOver,
-        Paused
+        Paused,
+        Menu
     }
 
     /// <summary>
@@ -51,6 +53,7 @@ namespace FF1.Core
         private BattleState _battleState;
         private GameOverState _gameOverState;
         private PausedState _pausedState;
+        private MenuState _menuState;
 
         public static GameStateManager Instance => _instance;
         public GameState CurrentStateType => _currentStateType;
@@ -95,6 +98,7 @@ namespace FF1.Core
             _battleState = new BattleState(this);
             _gameOverState = new GameOverState(this);
             _pausedState = new PausedState(this);
+            _menuState = new MenuState(this);
         }
 
         /// <summary>
@@ -168,6 +172,7 @@ namespace FF1.Core
                 GameState.Battle => _battleState,
                 GameState.GameOver => _gameOverState,
                 GameState.Paused => _pausedState,
+                GameState.Menu => _menuState,
                 _ => throw new ArgumentOutOfRangeException(nameof(stateType), $"Unhandled state type: {stateType}")
             };
         }
@@ -358,7 +363,7 @@ namespace FF1.Core
         public void Exit()
         {
             Debug.Log("[BattleState] Exited");
-            GameEvents.TriggerBattleEnded();
+            GameEvents.TriggerBattleEnded(true);
             // TODO: Cleanup battle
         }
     }
@@ -417,6 +422,40 @@ namespace FF1.Core
             Debug.Log("[PausedState] Exited");
             Time.timeScale = 1f;
             // TODO: Hide pause menu
+        }
+    }
+
+    public class MenuState : IGameState
+    {
+        private readonly GameStateManager _manager;
+
+        public MenuState(GameStateManager manager)
+        {
+            _manager = manager;
+        }
+
+        public void Enter()
+        {
+            Debug.Log("[MenuState] Entered");
+            Time.timeScale = 0f;
+            // TODO: Show menu UI
+        }
+
+        public void Execute()
+        {
+            // TODO: Handle menu navigation
+            // Close menu with Escape key
+            if (Input.GetKeyDown(KeyCode.Escape))
+            {
+                _manager.ReturnToPreviousState();
+            }
+        }
+
+        public void Exit()
+        {
+            Debug.Log("[MenuState] Exited");
+            Time.timeScale = 1f;
+            // TODO: Hide menu UI
         }
     }
 

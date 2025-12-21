@@ -590,6 +590,7 @@ namespace FF1.Combat
     public class EnemyData
     {
         public string EnemyName;
+        public bool IsPlayer;
         public int Level;
         public int MaxHP;
         public int MaxMP;

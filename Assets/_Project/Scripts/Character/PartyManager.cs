@@ -128,7 +128,7 @@ namespace FF1.Character
         /// </summary>
         public List<CharacterData> GetDefeatedMembers()
         {
-            return _party.Where(c => c.IsDefeated).ToList();
+            return _party.Where(c => c.IsKO).ToList();
         }
 
         /// <summary>
@@ -136,7 +136,7 @@ namespace FF1.Character
         /// </summary>
         public bool IsPartyDefeated()
         {
-            return _party.All(c => c.IsDefeated);
+            return _party.All(c => c.IsKO);
         }
 
         #endregion
@@ -183,7 +183,7 @@ namespace FF1.Character
         {
             foreach (CharacterData character in _party)
             {
-                if (character.IsDefeated)
+                if (character.IsKO)
                 {
                     character.Revive(hpPercent);
                 }

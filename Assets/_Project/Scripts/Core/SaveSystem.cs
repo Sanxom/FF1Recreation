@@ -1,6 +1,7 @@
 using System;
 using System.IO;
 using UnityEngine;
+using FF1.World;
 
 namespace FF1.Core
 {
@@ -455,17 +456,6 @@ namespace FF1.Core
         public float playtime;
         public DateTime saveDate;
         public string location;
-    }
-
-    /// <summary>
-    /// Movement modes for world navigation
-    /// </summary>
-    public enum MovementMode
-    {
-        OnFoot,
-        Canoe,
-        Ship,
-        Airship
     }
 
     #endregion
