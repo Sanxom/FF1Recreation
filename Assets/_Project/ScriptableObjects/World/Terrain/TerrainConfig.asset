@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bb3092ce7799e6449ee9a5e5d0b4acf, type: 3}
+  m_Name: TerrainConfig
+  m_EditorClassIdentifier: Assembly-CSharp::FF1.World.TerrainConfiguration
+  _terrainProperties:
+  - terrainType: 0
+    displayName: Plains
+    walkable: 1
+    canoeAccessible: 0
+    shipAccessible: 0
+    airshipAccessible: 1
+    encounterRateModifier: 1
+    encountersEnabled: 1
+    speedModifier: 1
+  - terrainType: 1
+    displayName: Forest
+    walkable: 1
+    canoeAccessible: 0
+    shipAccessible: 0
+    airshipAccessible: 1
+    encounterRateModifier: 1.2
+    encountersEnabled: 1
+    speedModifier: 0.9
+  - terrainType: 2
+    displayName: Desert
+    walkable: 1
+    canoeAccessible: 0
+    shipAccessible: 0
+    airshipAccessible: 1
+    encounterRateModifier: 1.5
+    encountersEnabled: 1
+    speedModifier: 0.8
+  - terrainType: 3
+    displayName: Water
+    walkable: 0
+    canoeAccessible: 1
+    shipAccessible: 1
+    airshipAccessible: 1
+    encounterRateModifier: 0.7
+    encountersEnabled: 1
+    speedModifier: 1.2
+  - terrainType: 4
+    displayName: Mountain
+    walkable: 0
+    canoeAccessible: 0
+    shipAccessible: 0
+    airshipAccessible: 1
+    encounterRateModifier: 0.8
+    encountersEnabled: 1
+    speedModifier: 1
+  - terrainType: 5
+    displayName: Town
+    walkable: 1
+    canoeAccessible: 0
+    shipAccessible: 0
+    airshipAccessible: 1
+    encounterRateModifier: 1
+    encountersEnabled: 0
+    speedModifier: 1
+  - terrainType: 6
+    displayName: Castle
+    walkable: 1
+    canoeAccessible: 0
+    shipAccessible: 0
+    airshipAccessible: 1
+    encounterRateModifier: 1
+    encountersEnabled: 0
+    speedModifier: 1

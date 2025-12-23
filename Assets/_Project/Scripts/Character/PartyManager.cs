@@ -1,5 +1,6 @@
 using FF1.Combat;
 using FF1.Core;
+using FF1.Data;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
@@ -46,6 +47,13 @@ namespace FF1.Character
         }
 
         #endregion
+
+        private void Start()
+        {
+            CharacterClass warrior = GameDatabase.Instance.GetCharacterClass("warrior");
+            CharacterData hero = new CharacterData("Fighter", warrior);
+            AddCharacter(hero);
+        }
 
         #region Party Management
 

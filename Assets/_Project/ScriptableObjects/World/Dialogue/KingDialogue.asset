@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a9b4caf9589d184cb95f72bc14521d6, type: 3}
+  m_Name: KingDialogue
+  m_EditorClassIdentifier: Assembly-CSharp::FF1.World.DialogueTree
+  _treeName: King of Cornelia
+  _description: King asks heroes to rescue the princess
+  _rootNodeId: start
+  _nodes:
+  - nodeId: start
+    text: Warriors of light! My daughter has been kidnapped by the evil knight Garland!
+    nextNodeId: help
+    choices: []
+  - nodeId: help
+    text: Please, brave heroes, rescue Princess Sarah from the Temple of Fiends!
+    nextNodeId: 
+    choices:
+    - choiceText: We'll save her!
+      targetNodeId: accept
+    - choiceText: 
+      targetNodeId: 
+  - nodeId: accept
+    text: Bless you, heroes! May the light guide your path!
+    nextNodeId: 
+    choices: []
+  - nodeId: decline
+    text: Please reconsider! The kingdom needs you!
+    nextNodeId: 
+    choices: []

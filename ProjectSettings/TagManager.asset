@@ -2,7 +2,7 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!78 &1
 TagManager:
-  serializedVersion: 2
+  serializedVersion: 3
   tags: []
   layers:
   - Default
@@ -11,10 +11,10 @@ TagManager:
   - 
   - Water
   - UI
-  - 
-  - 
-  - 
-  - 
+  - Player
+  - Collision
+  - NPC
+  - Enemy
   - 
   - 
   - 
@@ -41,3 +41,20 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Background
+    uniqueID: 418616255
+    locked: 0
+  - name: Terrain
+    uniqueID: 554078383
+    locked: 0
+  - name: Objects
+    uniqueID: 1600025863
+    locked: 0
+  - name: Characters
+    uniqueID: 2817113257
+    locked: 0
+  - name: UI
+    uniqueID: 1368551353
+    locked: 0
+  m_RenderingLayers:
+  - Default

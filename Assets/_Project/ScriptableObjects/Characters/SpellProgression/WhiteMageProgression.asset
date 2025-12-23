@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb6a08e1f84267146a61823b8cd24c75, type: 3}
+  m_Name: WhiteMageProgression
+  m_EditorClassIdentifier: Assembly-CSharp::FF1.Combat.SpellProgression
+  _school: 0
+  _spellsByLevel:
+  - UnlockedAtLevel: 0
+    UsesPerLevel: 0
+    AvailableSpells: []
+  - UnlockedAtLevel: 0
+    UsesPerLevel: 0
+    AvailableSpells: []
+  - UnlockedAtLevel: 0
+    UsesPerLevel: 0
+    AvailableSpells: []
+  - UnlockedAtLevel: 0
+    UsesPerLevel: 0
+    AvailableSpells: []
+  - UnlockedAtLevel: 0
+    UsesPerLevel: 0
+    AvailableSpells: []
+  - UnlockedAtLevel: 0
+    UsesPerLevel: 0
+    AvailableSpells: []
+  - UnlockedAtLevel: 0
+    UsesPerLevel: 0
+    AvailableSpells: []
+  - UnlockedAtLevel: 0
+    UsesPerLevel: 0
+    AvailableSpells: []

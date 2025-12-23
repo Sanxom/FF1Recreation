@@ -1,0 +1,6194 @@
+fileFormatVersion: 2
+guid: 1ca3f017038ac3646a113374f1073989
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9090869324774124409
+    second: NES - Final Fantasy - Playable Characters - Light Warriors_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 236
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97b28a24c71492e70800000000000000
+      internalID: 9090869324774124409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_1
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 236
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cd47a13c90a2644bb5ad8369c21683a
+      internalID: 1721052770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_2
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 236
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfbf10e6c6ee6ec43873fab9cf4e0d5b
+      internalID: -536461066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_3
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 236
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b95f498030ab4144803be150f70f33a
+      internalID: 648766074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_4
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 236
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0d8816e6bf0dd44c8a3450cd2fcb994
+      internalID: -759210760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_5
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 236
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77684f9b93a08a34cbbcb8926eaa1c50
+      internalID: 1294922712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_6
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 236
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61214af3f7be4f74d88dbe201dfc535c
+      internalID: -1359372367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_7
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 236
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da2f2b88df1d59b4590d1be05f55f3d1
+      internalID: -1536747128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_8
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 236
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9fa69a42f558e94f87b3247d6f419ea
+      internalID: -1640939774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_9
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 236
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c8ea449aa9247646a093ad9dd3c4a71
+      internalID: 1735226065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_10
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 236
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d63ddfabb8b2974d83e4107fbc4445b
+      internalID: -1499958942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_11
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 236
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e8db5a75cbdaa248a6332fbe12711d5
+      internalID: 1253257534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_12
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 236
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a117e0bc9bdabf4d9eb7d4b8a828613
+      internalID: 1266264089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_13
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 236
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbb0c31c64a564d4cb1c7c7f1ffa87d1
+      internalID: 1628217112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_14
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 236
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c37ac1e860eade439bfd76495647333
+      internalID: 1186126099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_15
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 236
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfabadf5d9fc124418d1f4ee526a42a8
+      internalID: 1289673289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_16
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 236
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3ad833dd2045f14b92789082f7196b5
+      internalID: 1974152566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_17
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 236
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 217b75ce2652345419e44d92bff8cadc
+      internalID: 2145503582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_18
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 236
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 182be9e142f7fcc499a1f9457f0ef280
+      internalID: -661414805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_19
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 236
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ba738b178646e94fb90033d02631312
+      internalID: -353209177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_20
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 236
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e11babb7086cd44f88d4253b5e21ef8
+      internalID: -320768513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_21
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 260
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5384933f63ee1a0429326e8bc8f0df96
+      internalID: -21416519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_22
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 211
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 057cc45ea5e57334aa08facf6865c8e8
+      internalID: -320779570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_23
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 211
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a4c3f14d06e8ac4b88f0f9441b32b36
+      internalID: -132718200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_24
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 211
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 660b573f6efdb254c902e0ecbe00375a
+      internalID: -243142961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_25
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 211
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb845289f16d5064ca42e3bde00ae383
+      internalID: 1534877266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_26
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 211
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c61e2caac33a7ea47b50b3a4b83c1622
+      internalID: 1026649472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_27
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 211
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6f9efc9dbc55024d81c53d167ffe092
+      internalID: 1054921613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_28
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 211
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00ca2a6b699b22f48879a1134558e5f4
+      internalID: 633523530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_29
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 211
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fd6c6f78ca7f264085416491811bdbf
+      internalID: 709058515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_30
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 211
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 472702785e48bd34b944dc6e17f0c60b
+      internalID: 278991727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_31
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 211
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ade5cd89157f7846a54af21c2abd3ae
+      internalID: -2084808704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_32
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 211
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf8073a348a2550429aed9a8fa6095e8
+      internalID: -290192986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_33
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 211
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27ad41ad094021c428637bb24e089d7d
+      internalID: -1895367884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_34
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 211
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08f07b78d31a32644a50cfe7e65f55be
+      internalID: 104814711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_35
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 211
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3c04c17f6a5b134abec5f6891084aec
+      internalID: 1105495931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_36
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 211
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31c98e62487b64141b2b526f1e7a1e40
+      internalID: 1036647887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_37
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 211
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72be7aebc56f24b4d99a6a3250836d11
+      internalID: 1486334123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_38
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 211
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa6c6a316e7a5b44ab055e9178fd5d0a
+      internalID: 2132564465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_39
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 211
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 366c11be0f03a614794842b12148e5f7
+      internalID: -1163304322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_40
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 211
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ece6fb44df417ea4ea422965d968ca74
+      internalID: 906737072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_41
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 211
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36262e87088cf4740a621fd9e640da29
+      internalID: 1557005777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_42
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 211
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09f909101f888ee40a8731666cd4643d
+      internalID: -1410529553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_43
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 227
+        width: 20
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f1baf546b7192846958a9c3e903a588
+      internalID: -825784101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 199
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39f6368f14b6c1c4a96f2f969df60161
+      internalID: 1536893069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_45
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 199
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65ca3efe504e2e3449a315ffd6c47087
+      internalID: -1040754718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_46
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 199
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d92f8cbc9961fa4c89a2bbfe888f3d1
+      internalID: -192673994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_47
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 199
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bed2d58ac0f0b73458e985ab38598749
+      internalID: 622133657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_48
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 199
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88d20945ff4360949b76d4f4342a3f5e
+      internalID: -1548440919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_49
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 199
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd9a4e06de7cf22449b19ec41939f168
+      internalID: 364568596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_50
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 199
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8a9c26ce014fc44489702afe0be0f11
+      internalID: -1897979897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_51
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 199
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9178c5224f263294598f6b0ed47abcdf
+      internalID: -896277499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_52
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 199
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d65a393625af334eb1d33a5ad9dd5c5
+      internalID: 1401230463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_53
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 199
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de030a573a5b8db4facea27dde52f858
+      internalID: 1884780612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_54
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 199
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95dd8a8de89fe9748b0e5fbc9731abc5
+      internalID: -899712718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_55
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 199
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b25fadf99f0fdc4498ee1bf8861dde94
+      internalID: 1941288451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_56
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 199
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6453af0bf32c2c341af3fe09b45b1ac8
+      internalID: 22303335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_57
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 199
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1504389a65016940a48cf1be9a20b96
+      internalID: -970528829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_58
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 199
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c39da48465d32743bd23ac637e0b483
+      internalID: -287183451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_59
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 199
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7e30a1559589fb4d8ad8d559e17f955
+      internalID: -2016964485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_60
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 199
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7778252a559b0d240940f5fb7cea8704
+      internalID: -367878375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_61
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 199
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e7e61bc36268a64babb9e52accd2ceb
+      internalID: -1418185097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_62
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 199
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fbc9bcad59623142ab6300f9d3c759f
+      internalID: -1052514238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_63
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 199
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e9676d968da0de4a93a89a101bd8d8a
+      internalID: 719295610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_64
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 199
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a0f97b51ed43c548855ad0895d28a7b
+      internalID: -441050959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_65
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 199
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5106cadeb4b7e7468ae21778d0a6a7d
+      internalID: 1511805537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_66
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 177
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a98464152963494fa7708d85c437797
+      internalID: -16141741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_67
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 177
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 447bdd9f3ba95f649947b1a7a2013cfa
+      internalID: 1914992944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_68
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 177
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 225b92251cfd3b34381df9c59a1bb82a
+      internalID: -100500571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_69
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 177
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1467192949ad6941aec27e4fcf1158f
+      internalID: 1621734226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_70
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 177
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5cf5cc149a195343baff6d3b0a49904
+      internalID: -2001851975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_71
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 177
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2449485d81732145b8919892bc6badc
+      internalID: 637527450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_72
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 177
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3485c8db2f9224a4d8ee17d98c24f819
+      internalID: 1118869924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_73
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 177
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8635385ac1c52b40ba1986d5b782fb6
+      internalID: 278618893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_74
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 177
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec8e3985533d6fc4d92742b9621dc8f3
+      internalID: -662891756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_75
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 177
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 497d3e9fd5ef9424e9f5b27b55ed3c08
+      internalID: 654839946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_76
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 177
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3e0b909396398047bbb9782e0a7fdbc
+      internalID: 1827552933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_77
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 177
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d58c6a985b7b17b429444c96b4247ff4
+      internalID: -266004867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_78
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 177
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49808a33dfa68534cbb89759962631ca
+      internalID: 2003525036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_79
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 177
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c55a999601f45b84eae6bfb303c20cdf
+      internalID: 999379338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_80
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 177
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c02da12cd18263049854ef88a0410fb3
+      internalID: 1172821438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_81
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 177
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b5335590bc3a9a45ba27bb626780377
+      internalID: -971682698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_82
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 177
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3989df873d4829e47acddb1d2254133a
+      internalID: -874113675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_83
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 177
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 335e1ca538bf1704bbbc6b0b6009b3fd
+      internalID: -1071381323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_84
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 177
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d81fe8a7737c77e4682721e4302d7db5
+      internalID: 1656259459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_85
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 177
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33d8b7ef9ae177b4782bf5d5d6f80536
+      internalID: -366809536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_86
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 177
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 312e9e041ef968b43b3e979e575afd6b
+      internalID: -68191812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_87
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 177
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d97d3e0055c4804db08c46d8be145f9
+      internalID: 1479935074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_88
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 155
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a2e70e2565932f45b3dfc3edd70b877
+      internalID: 588447006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_89
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 155
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 135eb97daafa2af4696464ed00c9ad8f
+      internalID: 1600875737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_90
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 155
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f80f479e6e545b84280b53c2a84dc11e
+      internalID: -950523507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_91
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 155
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1869111b9c5724d47994b858403682d0
+      internalID: -154116221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_92
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 155
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 935653083e7376144ac8496cf6e7cc59
+      internalID: -1996871923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_93
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 155
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22fabb526eb4e6c499251f9839a19816
+      internalID: 500498594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_94
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 155
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e189f93bbecdc04499f72b14853bdcea
+      internalID: 1523433480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_95
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 155
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4437e36fe2b8c843adc221dcc90591a
+      internalID: -1025694177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_96
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 155
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8ceb607a9b762c4385c203526cc1f17
+      internalID: 1354224358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_97
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 155
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22afb60027570fd419933de20affb3e5
+      internalID: -85467835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_98
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 155
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b23becf24358b7419b5d5259174d423
+      internalID: 1547964813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_99
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 155
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 204c4ca7f523fa5458d286936c491f30
+      internalID: -193163918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_100
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 155
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7d76c34af3707541b9efde0fec3f481
+      internalID: -944223343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_101
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 155
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89b50642233583a4aba6155a3c7e3f2e
+      internalID: 369851803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_102
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 155
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97f4218791642b0439a0dfb85603f695
+      internalID: 1636048246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_103
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 155
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ecf1d28d0ca706408b787be3902f3a0
+      internalID: 589249205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_104
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 155
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f752027b69b39f54a9d3b7d556d0d41e
+      internalID: 1125409562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_105
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 155
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e34d1045b4c681d468d4fac603d2a27c
+      internalID: -330603277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_106
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 155
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3d4fd1566a97ec4496dc23c130c4600
+      internalID: -1514360916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_107
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 155
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1abc7efcd5c4e8d47a1bc3f972180ada
+      internalID: -1105154548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_108
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 155
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b864f9a81abf034087fb22fc268c2a3
+      internalID: -751236220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_109
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 155
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebedcf259fca28643b20b934fbfc6a8b
+      internalID: 1854027743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 133
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e53da38ab5b7b5439f7bbeb1cd452b4
+      internalID: -748049703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_111
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 133
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: debfc91d82b1ac6439dbf8aa2f4f7deb
+      internalID: -690094124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_112
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 133
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4ff969e384085d488aac3a185fa8c6d
+      internalID: 871852346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_113
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 133
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86dfe10faf0f9104798d282f0d13bdb1
+      internalID: 1309005993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_114
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 133
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcd657d293fdc4144935b71a9e7e928d
+      internalID: 2051531975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_115
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 133
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3772b808c5097cf47a12525e9e1f03a3
+      internalID: 1197466209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_116
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 133
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1b2b41d8ea3e9f4dab593db8d11f523
+      internalID: -808441166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_117
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 133
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2193f3904327b445be596fa2568aa72
+      internalID: 416323281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_118
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 133
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d9de707482aab04195be5e391b118af
+      internalID: 1600012292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_119
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 133
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5edb4694b27ac004887bfa04a7dcd60c
+      internalID: 815864312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_120
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 133
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e51b478cc1688a4688fcb4757caa6ff
+      internalID: 1689027382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_121
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 133
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f8c08f31da5d8a4086346df8898c303
+      internalID: -482850759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_122
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 133
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7d3541c4e98f7f489de2c61a3945060
+      internalID: 142037175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_123
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 133
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2a48f113eec286498e85743c88fbb67
+      internalID: 1313607773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_124
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 133
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97fe602679042b14abcc6a399089ac4c
+      internalID: 314426745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_125
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 133
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 763bd244fab0c83448cf55c52f2a91d1
+      internalID: 145987698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_126
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 133
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bcaaa3d30e442b47bfef7b01613db97
+      internalID: 344382593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_127
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 133
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71cf915f756281c4bb36a73a4a7fdf60
+      internalID: -1787377873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_128
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 133
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 502eb06baafbc7b469518c7ca6fa8614
+      internalID: -1650282801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_129
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 133
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efdfbae9eb2c40c48a91b15dec493976
+      internalID: 901622622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_130
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 133
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42598acd82a5af1409676ca8068ee0bf
+      internalID: -1679870772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_131
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 133
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c903b9b39b894c74aabadaedfce4aca5
+      internalID: 545008496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_132
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 111
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2e368fa404e75848b57ff407a2b78ba
+      internalID: 477039431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_133
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 111
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f6e6aaa519b84d4699d6757df724bce
+      internalID: 1665054844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_134
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 111
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a25114a96c7e154e9e12320e426cedf
+      internalID: 49880806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_135
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 111
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16d98e8833530b24db159369688cd4a3
+      internalID: -1643864007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_136
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 111
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df8b31a1792fc074ca49262d200f5fdb
+      internalID: 1590926096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_137
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 111
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49aa2fc2fc473e94bbcdbfbf8217fdbe
+      internalID: -1412705204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_138
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 111
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e1aa16b3ce9be44aa5d78ea69b8ae86
+      internalID: -304618672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_139
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 111
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b863bd3e335d4646aac4d96f5e9b6eb
+      internalID: 381459602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_140
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 111
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e21b7f11d001ef34ea2af019a3fd3807
+      internalID: 1649358407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_141
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 111
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0372339cf7f9634449d555a22084c3bb
+      internalID: 1931278697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_142
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 111
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 812f82a8a0d6c05489ac1d70e5c3aad4
+      internalID: -2010031948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_143
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 111
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ba56544ebea42b49a8ca45f2c29916e
+      internalID: 550033789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_144
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 111
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01acc4c52464d1d4c882e5884e103b70
+      internalID: 1548915530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_145
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 111
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf7362796889e7b418a250761d3c23b8
+      internalID: -1740909770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_146
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 111
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50bd8bdd0527623428b4334f62dd84ea
+      internalID: -175576203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_147
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 111
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4473838f3d0659a42b67fcfa279adae6
+      internalID: -720713657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_148
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 111
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4413a78576869e94aa1aaea234c3437c
+      internalID: -1285546758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_149
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 111
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1121dc6d805d9d4f8c9e98134fd7f98
+      internalID: 67978146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_150
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 111
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2246120772426ac4c86ebd3a6ebb7014
+      internalID: -302953705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_151
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 111
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ffe37c41b340e74dbfe0eb1fac99b9e
+      internalID: 1457830090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_152
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 111
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdaaeb0efb9adf2478423f1682e62459
+      internalID: 931270483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_153
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 111
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38df298ff314afb4587293914f437a3a
+      internalID: 1665214189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_154
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 89
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4db9e9553af1ff24f9783bc0a54f208d
+      internalID: -446098546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_155
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 89
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ee837b1783bea94c9bafd2d5af77ce1
+      internalID: -424836662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_156
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 89
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12e4fa3b1374b5847b4283caf79f5e14
+      internalID: -1843884576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_157
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 89
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cff069a9cf50f044bbcb82c21aeb42be
+      internalID: -616942994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_158
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 89
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42df39066b414d04c867b69dc1c7f29d
+      internalID: 950350818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_159
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 89
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82a1a10f9d8d82043b1fea511f557611
+      internalID: -1682615513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_160
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 89
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f192291df7dc2894c87b952c1b351ddd
+      internalID: 1676582785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_161
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 89
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b73c2dbab3f3ae44804b2adf3f70745
+      internalID: -1418544042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_162
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 89
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c3a8e50522ce6a4a98a401c2efab5b1
+      internalID: 2061337928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_163
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 89
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0774f2125c985c84ca5a397beb41ed60
+      internalID: 1337050375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_164
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 89
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f668fdbffa1bd4438a80b41069742c9
+      internalID: 986462545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_165
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 89
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 239e1e564a68ff74a962d69d1458a8e9
+      internalID: 309678109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_166
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 89
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a68238066630a1d448403f75709e23d5
+      internalID: -531238665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_167
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 89
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66462b1c31624914dbf91b06cdd3a95a
+      internalID: 954412296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_168
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 89
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55fc3211bb98f4247a1f56636071daa8
+      internalID: -1423746937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_169
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 89
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ed7bc5c3c7b1ba4592ffd23e1d5f394
+      internalID: -842082115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_170
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 89
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65e1e87dae12fa34c9f6987e545eea9f
+      internalID: -285106659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_171
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 89
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 405ef4b77bb067b40833c8bc0604bd7e
+      internalID: 1976428187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_172
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 89
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5f94eef5f07d05499011b877d90dd1b
+      internalID: -614200607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_173
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 89
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd5f38db7a2f6e040bbb10a821c21c73
+      internalID: -1586012586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_174
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 89
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59d353796276532459c0cf89bb392a53
+      internalID: 1800460285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_175
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 89
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d18c3938c853a94784e3bb109729041
+      internalID: 537910095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_176
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 67
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e13393a266609fe48961db19e23bf053
+      internalID: -1683392586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_177
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 67
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28734f8286d6c2e47aca66fcbe42eba7
+      internalID: 454392674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_178
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 67
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f2ad96a3237cb545a4d9707dbb19353
+      internalID: 1687636980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_179
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 67
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b99c415241d06664dabd91a63cfb7758
+      internalID: -1032362311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_180
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 67
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75eddd06671866048974df4c408df149
+      internalID: -1894849559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_181
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 67
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f56a50dcaff782249b87bf4ac21dd7ae
+      internalID: -1137320048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_182
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 67
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0353e3ffc3445b44b9e153833ac8903
+      internalID: 232561367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_183
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 67
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 308d2d3e09908794eb79cc36c6d40136
+      internalID: 1621480861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_184
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 67
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdc55956e42356a42aa15b8d128c7da4
+      internalID: 2138828734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_185
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 67
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b23bc87d411ac9d4fa03a3ee8d810d2e
+      internalID: 1575250376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_186
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 67
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee69d933622b0a24b87535acd0530db4
+      internalID: 2079661106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_187
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 67
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2498f1d2d06a2cd4ca5e63cb892deefb
+      internalID: 610218627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_188
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 67
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9bb7e6be08c8b94f9ff205ba9a60684
+      internalID: 1027454080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_189
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 67
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec488b577246019418f50591ebdf1e4b
+      internalID: 959433682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_190
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 67
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e10e2da1fef3a541851204d06ce1f1d
+      internalID: 1644051177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_191
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 67
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 721518e280b9af04fa73b5a48971f260
+      internalID: -1709709312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_192
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 67
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21511b2c0aa075d4c8026c318d8f5af0
+      internalID: 1020182574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_193
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 67
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 945ac356fd0f10c4282d913d26cf6c8e
+      internalID: -1207603582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_194
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 67
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a04009ed0af330d40ba71b015a99f822
+      internalID: 2108446759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_195
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 67
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cdd18d88bb813c46a1bf2c8c03aec4d
+      internalID: -2105510798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_196
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 67
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 746a1d519be068840809f3606d2cd10c
+      internalID: 1337824164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_197
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 67
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36e60e4da16c9824da17fecf90445703
+      internalID: -507647539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_198
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 45
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 287f5e9b3c500ce4e8d9ae4e5f09d3d9
+      internalID: -840083078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_199
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 45
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d33f09bc21379d4ea0c35c148b0f0f3
+      internalID: -869458417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_200
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 45
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cea167415c636494d8c4998d1598b8af
+      internalID: 1313537433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_201
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 45
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78409d537f84a2c4db4a6a1bf8c5c809
+      internalID: 318844930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_202
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 45
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fca79a12541ce654dab6c3328e9fed6a
+      internalID: 1398068911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_203
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 45
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3495b9b332b29ba48a1e1be28571690f
+      internalID: -404116748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_204
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 45
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a32a4635c3ba9a049b8f01301816ea7b
+      internalID: -1140882046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_205
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 45
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64b1df0ce59e30848bacb9129645510a
+      internalID: -1254086559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_206
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 45
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efb61d4e5b12ffc4c83941c6dc655a02
+      internalID: 1774071730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_207
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 45
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af90bd8c867f7f64c8b4a755cd0e2a71
+      internalID: -465937446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_208
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 45
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 317b73558ae99ad4a8916746169865a3
+      internalID: -483128988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_209
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 45
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae69f16d3c02e2740b65df2353f9e5d0
+      internalID: -993041588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_210
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 45
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cf4900337c27ee408dd20970bce7d07
+      internalID: -1267953442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_211
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 45
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de161c0c0fa219b4c95e6c3889b3d3ee
+      internalID: -2637827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_212
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 45
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f97daad5eb822c4da6ead1ff088aee8
+      internalID: 1755194352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_213
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 45
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2088ed03d24440b4a83e46a67c887942
+      internalID: -935935350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_214
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 45
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e99e33fbe444d754ca79dc0df13aab65
+      internalID: -347229397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_215
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 45
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa149ffccfa83a34ea6ecd4c6e081eef
+      internalID: -917575553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_216
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 45
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 861053a6cbd97ee4482c79f4a630a2f5
+      internalID: -1005678326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_217
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 45
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 104524703c7a07d4cabe4534ca4a204a
+      internalID: 1277162558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_218
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 45
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ee07e60d635a4e4d9d122c188b2bc06
+      internalID: -1812707924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_219
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 45
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c95b2eb4121dd0f43a639d66ea9fe88f
+      internalID: -1319807636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_220
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 23
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43d48ffb502491d44bbb70f95a555e27
+      internalID: 444012640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_221
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 23
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e4e0238b0b0d5a42967adeaec797e79
+      internalID: -841425235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_222
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 23
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1436a570fcf27d14e80b00f885dd93dc
+      internalID: -90710564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_223
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 23
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cba3a4d3f6bfc9a4e90e78b080a9e969
+      internalID: -1155591859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_224
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 23
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8acab9c67975ff34ea5717ee0bcc42a8
+      internalID: -2022787159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_225
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 23
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e9dae2ed1d6ea846a4310aa84d7844b
+      internalID: -471190740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_226
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 23
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 427aa03f22d7dc14ca9dbf6b392a7343
+      internalID: -1760335815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_227
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 23
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db2a792ade04a534eb8acc024cf08696
+      internalID: -1440695082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_228
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 23
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18345b7b22d18af4b9e1ee5ebb6306a7
+      internalID: -1173774173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_229
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 23
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bad56f0265acc64ab716fa66d6075a4
+      internalID: -1560858941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_230
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 23
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b427763ba94e564487eedc5e40899d0
+      internalID: 1142115321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_231
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 23
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fee13a7929d8704e9bb8b09720f4558
+      internalID: -2013551390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_232
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 23
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8faa2cc75e33cf142b6c097d4c79b831
+      internalID: -377615829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_233
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 23
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60bb3df6ceadbbe44981ea1907d846cd
+      internalID: -1797739610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_234
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 23
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35935f26a935eac45a23c374e638b91c
+      internalID: -395073774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_235
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 23
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84ffccb40d864134983a079abd9c1bce
+      internalID: 1264073222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_236
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 23
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a396284cae06e074b93e8c3ac3856efb
+      internalID: 1260375291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_237
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 23
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fdc4292338fd5a49b5f68179ebc14dc
+      internalID: -1110516950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_238
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 23
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78c2b038c9bc39347bd80d363b070895
+      internalID: 97793935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_239
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 23
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57c80a497699a274a88a5922b8fa2c02
+      internalID: -1016238065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_240
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 23
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbc1b50d17f260d49b5ae2288ec8b631
+      internalID: -468781013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_241
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 23
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c6a06204f0ca3549a5c64062975b633
+      internalID: -72678316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_242
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6810ab742b9655c48b2d1344d1e02b74
+      internalID: 1822412665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_243
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e954d6142063664aa324365f2602dc1
+      internalID: 176660849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_244
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 1
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb9849aacfa82a74c9bc71d8b7910bd2
+      internalID: 396117453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_245
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 587f2484e6164ea4db6581907843a4e7
+      internalID: -1709294783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_246
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3238eef6e39e32c41bd6836218d52f0c
+      internalID: 523990149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_247
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b357f72ea7dd30e4d8dcc36247f6d9db
+      internalID: 736814504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_248
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 1
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbda60dfece05544e9031cd07fe827b9
+      internalID: 1351496304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_249
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 1
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8d752db6d4399a4b9eed78645488246
+      internalID: 14633991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_250
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c01eac7de721c845b85774310b8a35c
+      internalID: -336167859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_251
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 1
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9673e87cb3dbd8143839a80836ab67c6
+      internalID: 329214834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_252
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 1
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7561c943448fa7a409018954a7c3a8af
+      internalID: -1259103315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_253
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 1
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b447520684f1c9b4a822b9a71caf586c
+      internalID: 262578780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_254
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 1
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 643060358666a574ab9f43b33f3ec662
+      internalID: 112965879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_255
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 1
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f4911e386b19d04ebb0d85b9d8a0021
+      internalID: 1124093911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_256
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 1
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32ecddd1165bb0648954c01ad59d5e9d
+      internalID: 406581667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_257
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 1
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61c2f232033e0ae46a649b93d4c7b590
+      internalID: -1929765251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_258
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4664a5d6546af54499ec990fc9f57c47
+      internalID: -867146840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_259
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfb571a1e003e3d41843a919d04b2578
+      internalID: -193769105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_260
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 1
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a31f18001575a9e4885df71778e08c40
+      internalID: 1580525572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_261
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 1
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30cae2d7be70447489381436b541da4b
+      internalID: 270627887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_262
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f547658aafcad0c4c8fee43542c17c6b
+      internalID: -1898990751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Final Fantasy - Playable Characters - Light Warriors_263
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 1
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a86ee58ce53315842afce5c2f40325a6
+      internalID: -1796570119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1b1799c907752224f8167d8f6716b70b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":21.0,"y":12.0},"gridSpriteSize":{"x":18.0,"y":22.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":1,"spriteAlignment":0,"pivotUnitMode":1,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      NES - Final Fantasy - Playable Characters - Light Warriors_0: 9090869324774124409
+      NES - Final Fantasy - Playable Characters - Light Warriors_1: 1721052770
+      NES - Final Fantasy - Playable Characters - Light Warriors_10: -1499958942
+      NES - Final Fantasy - Playable Characters - Light Warriors_100: -944223343
+      NES - Final Fantasy - Playable Characters - Light Warriors_101: 369851803
+      NES - Final Fantasy - Playable Characters - Light Warriors_102: 1636048246
+      NES - Final Fantasy - Playable Characters - Light Warriors_103: 589249205
+      NES - Final Fantasy - Playable Characters - Light Warriors_104: 1125409562
+      NES - Final Fantasy - Playable Characters - Light Warriors_105: -330603277
+      NES - Final Fantasy - Playable Characters - Light Warriors_106: -1514360916
+      NES - Final Fantasy - Playable Characters - Light Warriors_107: -1105154548
+      NES - Final Fantasy - Playable Characters - Light Warriors_108: -751236220
+      NES - Final Fantasy - Playable Characters - Light Warriors_109: 1854027743
+      NES - Final Fantasy - Playable Characters - Light Warriors_11: 1253257534
+      NES - Final Fantasy - Playable Characters - Light Warriors_110: -748049703
+      NES - Final Fantasy - Playable Characters - Light Warriors_111: -690094124
+      NES - Final Fantasy - Playable Characters - Light Warriors_112: 871852346
+      NES - Final Fantasy - Playable Characters - Light Warriors_113: 1309005993
+      NES - Final Fantasy - Playable Characters - Light Warriors_114: 2051531975
+      NES - Final Fantasy - Playable Characters - Light Warriors_115: 1197466209
+      NES - Final Fantasy - Playable Characters - Light Warriors_116: -808441166
+      NES - Final Fantasy - Playable Characters - Light Warriors_117: 416323281
+      NES - Final Fantasy - Playable Characters - Light Warriors_118: 1600012292
+      NES - Final Fantasy - Playable Characters - Light Warriors_119: 815864312
+      NES - Final Fantasy - Playable Characters - Light Warriors_12: 1266264089
+      NES - Final Fantasy - Playable Characters - Light Warriors_120: 1689027382
+      NES - Final Fantasy - Playable Characters - Light Warriors_121: -482850759
+      NES - Final Fantasy - Playable Characters - Light Warriors_122: 142037175
+      NES - Final Fantasy - Playable Characters - Light Warriors_123: 1313607773
+      NES - Final Fantasy - Playable Characters - Light Warriors_124: 314426745
+      NES - Final Fantasy - Playable Characters - Light Warriors_125: 145987698
+      NES - Final Fantasy - Playable Characters - Light Warriors_126: 344382593
+      NES - Final Fantasy - Playable Characters - Light Warriors_127: -1787377873
+      NES - Final Fantasy - Playable Characters - Light Warriors_128: -1650282801
+      NES - Final Fantasy - Playable Characters - Light Warriors_129: 901622622
+      NES - Final Fantasy - Playable Characters - Light Warriors_13: 1628217112
+      NES - Final Fantasy - Playable Characters - Light Warriors_130: -1679870772
+      NES - Final Fantasy - Playable Characters - Light Warriors_131: 545008496
+      NES - Final Fantasy - Playable Characters - Light Warriors_132: 477039431
+      NES - Final Fantasy - Playable Characters - Light Warriors_133: 1665054844
+      NES - Final Fantasy - Playable Characters - Light Warriors_134: 49880806
+      NES - Final Fantasy - Playable Characters - Light Warriors_135: -1643864007
+      NES - Final Fantasy - Playable Characters - Light Warriors_136: 1590926096
+      NES - Final Fantasy - Playable Characters - Light Warriors_137: -1412705204
+      NES - Final Fantasy - Playable Characters - Light Warriors_138: -304618672
+      NES - Final Fantasy - Playable Characters - Light Warriors_139: 381459602
+      NES - Final Fantasy - Playable Characters - Light Warriors_14: 1186126099
+      NES - Final Fantasy - Playable Characters - Light Warriors_140: 1649358407
+      NES - Final Fantasy - Playable Characters - Light Warriors_141: 1931278697
+      NES - Final Fantasy - Playable Characters - Light Warriors_142: -2010031948
+      NES - Final Fantasy - Playable Characters - Light Warriors_143: 550033789
+      NES - Final Fantasy - Playable Characters - Light Warriors_144: 1548915530
+      NES - Final Fantasy - Playable Characters - Light Warriors_145: -1740909770
+      NES - Final Fantasy - Playable Characters - Light Warriors_146: -175576203
+      NES - Final Fantasy - Playable Characters - Light Warriors_147: -720713657
+      NES - Final Fantasy - Playable Characters - Light Warriors_148: -1285546758
+      NES - Final Fantasy - Playable Characters - Light Warriors_149: 67978146
+      NES - Final Fantasy - Playable Characters - Light Warriors_15: 1289673289
+      NES - Final Fantasy - Playable Characters - Light Warriors_150: -302953705
+      NES - Final Fantasy - Playable Characters - Light Warriors_151: 1457830090
+      NES - Final Fantasy - Playable Characters - Light Warriors_152: 931270483
+      NES - Final Fantasy - Playable Characters - Light Warriors_153: 1665214189
+      NES - Final Fantasy - Playable Characters - Light Warriors_154: -446098546
+      NES - Final Fantasy - Playable Characters - Light Warriors_155: -424836662
+      NES - Final Fantasy - Playable Characters - Light Warriors_156: -1843884576
+      NES - Final Fantasy - Playable Characters - Light Warriors_157: -616942994
+      NES - Final Fantasy - Playable Characters - Light Warriors_158: 950350818
+      NES - Final Fantasy - Playable Characters - Light Warriors_159: -1682615513
+      NES - Final Fantasy - Playable Characters - Light Warriors_16: 1974152566
+      NES - Final Fantasy - Playable Characters - Light Warriors_160: 1676582785
+      NES - Final Fantasy - Playable Characters - Light Warriors_161: -1418544042
+      NES - Final Fantasy - Playable Characters - Light Warriors_162: 2061337928
+      NES - Final Fantasy - Playable Characters - Light Warriors_163: 1337050375
+      NES - Final Fantasy - Playable Characters - Light Warriors_164: 986462545
+      NES - Final Fantasy - Playable Characters - Light Warriors_165: 309678109
+      NES - Final Fantasy - Playable Characters - Light Warriors_166: -531238665
+      NES - Final Fantasy - Playable Characters - Light Warriors_167: 954412296
+      NES - Final Fantasy - Playable Characters - Light Warriors_168: -1423746937
+      NES - Final Fantasy - Playable Characters - Light Warriors_169: -842082115
+      NES - Final Fantasy - Playable Characters - Light Warriors_17: 2145503582
+      NES - Final Fantasy - Playable Characters - Light Warriors_170: -285106659
+      NES - Final Fantasy - Playable Characters - Light Warriors_171: 1976428187
+      NES - Final Fantasy - Playable Characters - Light Warriors_172: -614200607
+      NES - Final Fantasy - Playable Characters - Light Warriors_173: -1586012586
+      NES - Final Fantasy - Playable Characters - Light Warriors_174: 1800460285
+      NES - Final Fantasy - Playable Characters - Light Warriors_175: 537910095
+      NES - Final Fantasy - Playable Characters - Light Warriors_176: -1683392586
+      NES - Final Fantasy - Playable Characters - Light Warriors_177: 454392674
+      NES - Final Fantasy - Playable Characters - Light Warriors_178: 1687636980
+      NES - Final Fantasy - Playable Characters - Light Warriors_179: -1032362311
+      NES - Final Fantasy - Playable Characters - Light Warriors_18: -661414805
+      NES - Final Fantasy - Playable Characters - Light Warriors_180: -1894849559
+      NES - Final Fantasy - Playable Characters - Light Warriors_181: -1137320048
+      NES - Final Fantasy - Playable Characters - Light Warriors_182: 232561367
+      NES - Final Fantasy - Playable Characters - Light Warriors_183: 1621480861
+      NES - Final Fantasy - Playable Characters - Light Warriors_184: 2138828734
+      NES - Final Fantasy - Playable Characters - Light Warriors_185: 1575250376
+      NES - Final Fantasy - Playable Characters - Light Warriors_186: 2079661106
+      NES - Final Fantasy - Playable Characters - Light Warriors_187: 610218627
+      NES - Final Fantasy - Playable Characters - Light Warriors_188: 1027454080
+      NES - Final Fantasy - Playable Characters - Light Warriors_189: 959433682
+      NES - Final Fantasy - Playable Characters - Light Warriors_19: -353209177
+      NES - Final Fantasy - Playable Characters - Light Warriors_190: 1644051177
+      NES - Final Fantasy - Playable Characters - Light Warriors_191: -1709709312
+      NES - Final Fantasy - Playable Characters - Light Warriors_192: 1020182574
+      NES - Final Fantasy - Playable Characters - Light Warriors_193: -1207603582
+      NES - Final Fantasy - Playable Characters - Light Warriors_194: 2108446759
+      NES - Final Fantasy - Playable Characters - Light Warriors_195: -2105510798
+      NES - Final Fantasy - Playable Characters - Light Warriors_196: 1337824164
+      NES - Final Fantasy - Playable Characters - Light Warriors_197: -507647539
+      NES - Final Fantasy - Playable Characters - Light Warriors_198: -840083078
+      NES - Final Fantasy - Playable Characters - Light Warriors_199: -869458417
+      NES - Final Fantasy - Playable Characters - Light Warriors_2: -536461066
+      NES - Final Fantasy - Playable Characters - Light Warriors_20: -320768513
+      NES - Final Fantasy - Playable Characters - Light Warriors_200: 1313537433
+      NES - Final Fantasy - Playable Characters - Light Warriors_201: 318844930
+      NES - Final Fantasy - Playable Characters - Light Warriors_202: 1398068911
+      NES - Final Fantasy - Playable Characters - Light Warriors_203: -404116748
+      NES - Final Fantasy - Playable Characters - Light Warriors_204: -1140882046
+      NES - Final Fantasy - Playable Characters - Light Warriors_205: -1254086559
+      NES - Final Fantasy - Playable Characters - Light Warriors_206: 1774071730
+      NES - Final Fantasy - Playable Characters - Light Warriors_207: -465937446
+      NES - Final Fantasy - Playable Characters - Light Warriors_208: -483128988
+      NES - Final Fantasy - Playable Characters - Light Warriors_209: -993041588
+      NES - Final Fantasy - Playable Characters - Light Warriors_21: -21416519
+      NES - Final Fantasy - Playable Characters - Light Warriors_210: -1267953442
+      NES - Final Fantasy - Playable Characters - Light Warriors_211: -2637827
+      NES - Final Fantasy - Playable Characters - Light Warriors_212: 1755194352
+      NES - Final Fantasy - Playable Characters - Light Warriors_213: -935935350
+      NES - Final Fantasy - Playable Characters - Light Warriors_214: -347229397
+      NES - Final Fantasy - Playable Characters - Light Warriors_215: -917575553
+      NES - Final Fantasy - Playable Characters - Light Warriors_216: -1005678326
+      NES - Final Fantasy - Playable Characters - Light Warriors_217: 1277162558
+      NES - Final Fantasy - Playable Characters - Light Warriors_218: -1812707924
+      NES - Final Fantasy - Playable Characters - Light Warriors_219: -1319807636
+      NES - Final Fantasy - Playable Characters - Light Warriors_22: -320779570
+      NES - Final Fantasy - Playable Characters - Light Warriors_220: 444012640
+      NES - Final Fantasy - Playable Characters - Light Warriors_221: -841425235
+      NES - Final Fantasy - Playable Characters - Light Warriors_222: -90710564
+      NES - Final Fantasy - Playable Characters - Light Warriors_223: -1155591859
+      NES - Final Fantasy - Playable Characters - Light Warriors_224: -2022787159
+      NES - Final Fantasy - Playable Characters - Light Warriors_225: -471190740
+      NES - Final Fantasy - Playable Characters - Light Warriors_226: -1760335815
+      NES - Final Fantasy - Playable Characters - Light Warriors_227: -1440695082
+      NES - Final Fantasy - Playable Characters - Light Warriors_228: -1173774173
+      NES - Final Fantasy - Playable Characters - Light Warriors_229: -1560858941
+      NES - Final Fantasy - Playable Characters - Light Warriors_23: -132718200
+      NES - Final Fantasy - Playable Characters - Light Warriors_230: 1142115321
+      NES - Final Fantasy - Playable Characters - Light Warriors_231: -2013551390
+      NES - Final Fantasy - Playable Characters - Light Warriors_232: -377615829
+      NES - Final Fantasy - Playable Characters - Light Warriors_233: -1797739610
+      NES - Final Fantasy - Playable Characters - Light Warriors_234: -395073774
+      NES - Final Fantasy - Playable Characters - Light Warriors_235: 1264073222
+      NES - Final Fantasy - Playable Characters - Light Warriors_236: 1260375291
+      NES - Final Fantasy - Playable Characters - Light Warriors_237: -1110516950
+      NES - Final Fantasy - Playable Characters - Light Warriors_238: 97793935
+      NES - Final Fantasy - Playable Characters - Light Warriors_239: -1016238065
+      NES - Final Fantasy - Playable Characters - Light Warriors_24: -243142961
+      NES - Final Fantasy - Playable Characters - Light Warriors_240: -468781013
+      NES - Final Fantasy - Playable Characters - Light Warriors_241: -72678316
+      NES - Final Fantasy - Playable Characters - Light Warriors_242: 1822412665
+      NES - Final Fantasy - Playable Characters - Light Warriors_243: 176660849
+      NES - Final Fantasy - Playable Characters - Light Warriors_244: 396117453
+      NES - Final Fantasy - Playable Characters - Light Warriors_245: -1709294783
+      NES - Final Fantasy - Playable Characters - Light Warriors_246: 523990149
+      NES - Final Fantasy - Playable Characters - Light Warriors_247: 736814504
+      NES - Final Fantasy - Playable Characters - Light Warriors_248: 1351496304
+      NES - Final Fantasy - Playable Characters - Light Warriors_249: 14633991
+      NES - Final Fantasy - Playable Characters - Light Warriors_25: 1534877266
+      NES - Final Fantasy - Playable Characters - Light Warriors_250: -336167859
+      NES - Final Fantasy - Playable Characters - Light Warriors_251: 329214834
+      NES - Final Fantasy - Playable Characters - Light Warriors_252: -1259103315
+      NES - Final Fantasy - Playable Characters - Light Warriors_253: 262578780
+      NES - Final Fantasy - Playable Characters - Light Warriors_254: 112965879
+      NES - Final Fantasy - Playable Characters - Light Warriors_255: 1124093911
+      NES - Final Fantasy - Playable Characters - Light Warriors_256: 406581667
+      NES - Final Fantasy - Playable Characters - Light Warriors_257: -1929765251
+      NES - Final Fantasy - Playable Characters - Light Warriors_258: -867146840
+      NES - Final Fantasy - Playable Characters - Light Warriors_259: -193769105
+      NES - Final Fantasy - Playable Characters - Light Warriors_26: 1026649472
+      NES - Final Fantasy - Playable Characters - Light Warriors_260: 1580525572
+      NES - Final Fantasy - Playable Characters - Light Warriors_261: 270627887
+      NES - Final Fantasy - Playable Characters - Light Warriors_262: -1898990751
+      NES - Final Fantasy - Playable Characters - Light Warriors_263: -1796570119
+      NES - Final Fantasy - Playable Characters - Light Warriors_27: 1054921613
+      NES - Final Fantasy - Playable Characters - Light Warriors_28: 633523530
+      NES - Final Fantasy - Playable Characters - Light Warriors_29: 709058515
+      NES - Final Fantasy - Playable Characters - Light Warriors_3: 648766074
+      NES - Final Fantasy - Playable Characters - Light Warriors_30: 278991727
+      NES - Final Fantasy - Playable Characters - Light Warriors_31: -2084808704
+      NES - Final Fantasy - Playable Characters - Light Warriors_32: -290192986
+      NES - Final Fantasy - Playable Characters - Light Warriors_33: -1895367884
+      NES - Final Fantasy - Playable Characters - Light Warriors_34: 104814711
+      NES - Final Fantasy - Playable Characters - Light Warriors_35: 1105495931
+      NES - Final Fantasy - Playable Characters - Light Warriors_36: 1036647887
+      NES - Final Fantasy - Playable Characters - Light Warriors_37: 1486334123
+      NES - Final Fantasy - Playable Characters - Light Warriors_38: 2132564465
+      NES - Final Fantasy - Playable Characters - Light Warriors_39: -1163304322
+      NES - Final Fantasy - Playable Characters - Light Warriors_4: -759210760
+      NES - Final Fantasy - Playable Characters - Light Warriors_40: 906737072
+      NES - Final Fantasy - Playable Characters - Light Warriors_41: 1557005777
+      NES - Final Fantasy - Playable Characters - Light Warriors_42: -1410529553
+      NES - Final Fantasy - Playable Characters - Light Warriors_43: -825784101
+      NES - Final Fantasy - Playable Characters - Light Warriors_44: 1536893069
+      NES - Final Fantasy - Playable Characters - Light Warriors_45: -1040754718
+      NES - Final Fantasy - Playable Characters - Light Warriors_46: -192673994
+      NES - Final Fantasy - Playable Characters - Light Warriors_47: 622133657
+      NES - Final Fantasy - Playable Characters - Light Warriors_48: -1548440919
+      NES - Final Fantasy - Playable Characters - Light Warriors_49: 364568596
+      NES - Final Fantasy - Playable Characters - Light Warriors_5: 1294922712
+      NES - Final Fantasy - Playable Characters - Light Warriors_50: -1897979897
+      NES - Final Fantasy - Playable Characters - Light Warriors_51: -896277499
+      NES - Final Fantasy - Playable Characters - Light Warriors_52: 1401230463
+      NES - Final Fantasy - Playable Characters - Light Warriors_53: 1884780612
+      NES - Final Fantasy - Playable Characters - Light Warriors_54: -899712718
+      NES - Final Fantasy - Playable Characters - Light Warriors_55: 1941288451
+      NES - Final Fantasy - Playable Characters - Light Warriors_56: 22303335
+      NES - Final Fantasy - Playable Characters - Light Warriors_57: -970528829
+      NES - Final Fantasy - Playable Characters - Light Warriors_58: -287183451
+      NES - Final Fantasy - Playable Characters - Light Warriors_59: -2016964485
+      NES - Final Fantasy - Playable Characters - Light Warriors_6: -1359372367
+      NES - Final Fantasy - Playable Characters - Light Warriors_60: -367878375
+      NES - Final Fantasy - Playable Characters - Light Warriors_61: -1418185097
+      NES - Final Fantasy - Playable Characters - Light Warriors_62: -1052514238
+      NES - Final Fantasy - Playable Characters - Light Warriors_63: 719295610
+      NES - Final Fantasy - Playable Characters - Light Warriors_64: -441050959
+      NES - Final Fantasy - Playable Characters - Light Warriors_65: 1511805537
+      NES - Final Fantasy - Playable Characters - Light Warriors_66: -16141741
+      NES - Final Fantasy - Playable Characters - Light Warriors_67: 1914992944
+      NES - Final Fantasy - Playable Characters - Light Warriors_68: -100500571
+      NES - Final Fantasy - Playable Characters - Light Warriors_69: 1621734226
+      NES - Final Fantasy - Playable Characters - Light Warriors_7: -1536747128
+      NES - Final Fantasy - Playable Characters - Light Warriors_70: -2001851975
+      NES - Final Fantasy - Playable Characters - Light Warriors_71: 637527450
+      NES - Final Fantasy - Playable Characters - Light Warriors_72: 1118869924
+      NES - Final Fantasy - Playable Characters - Light Warriors_73: 278618893
+      NES - Final Fantasy - Playable Characters - Light Warriors_74: -662891756
+      NES - Final Fantasy - Playable Characters - Light Warriors_75: 654839946
+      NES - Final Fantasy - Playable Characters - Light Warriors_76: 1827552933
+      NES - Final Fantasy - Playable Characters - Light Warriors_77: -266004867
+      NES - Final Fantasy - Playable Characters - Light Warriors_78: 2003525036
+      NES - Final Fantasy - Playable Characters - Light Warriors_79: 999379338
+      NES - Final Fantasy - Playable Characters - Light Warriors_8: -1640939774
+      NES - Final Fantasy - Playable Characters - Light Warriors_80: 1172821438
+      NES - Final Fantasy - Playable Characters - Light Warriors_81: -971682698
+      NES - Final Fantasy - Playable Characters - Light Warriors_82: -874113675
+      NES - Final Fantasy - Playable Characters - Light Warriors_83: -1071381323
+      NES - Final Fantasy - Playable Characters - Light Warriors_84: 1656259459
+      NES - Final Fantasy - Playable Characters - Light Warriors_85: -366809536
+      NES - Final Fantasy - Playable Characters - Light Warriors_86: -68191812
+      NES - Final Fantasy - Playable Characters - Light Warriors_87: 1479935074
+      NES - Final Fantasy - Playable Characters - Light Warriors_88: 588447006
+      NES - Final Fantasy - Playable Characters - Light Warriors_89: 1600875737
+      NES - Final Fantasy - Playable Characters - Light Warriors_9: 1735226065
+      NES - Final Fantasy - Playable Characters - Light Warriors_90: -950523507
+      NES - Final Fantasy - Playable Characters - Light Warriors_91: -154116221
+      NES - Final Fantasy - Playable Characters - Light Warriors_92: -1996871923
+      NES - Final Fantasy - Playable Characters - Light Warriors_93: 500498594
+      NES - Final Fantasy - Playable Characters - Light Warriors_94: 1523433480
+      NES - Final Fantasy - Playable Characters - Light Warriors_95: -1025694177
+      NES - Final Fantasy - Playable Characters - Light Warriors_96: 1354224358
+      NES - Final Fantasy - Playable Characters - Light Warriors_97: -85467835
+      NES - Final Fantasy - Playable Characters - Light Warriors_98: 1547964813
+      NES - Final Fantasy - Playable Characters - Light Warriors_99: -193163918
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
